@@ -1,28 +1,63 @@
-# Twiggy Genie — catalogue starter
+# 🍽️ Twiggy Genie
 
-This is a **partial starter**, not a submission-ready solution. It includes the supplied dataset and a read-only FastAPI catalogue. The dataset README is in `data/README.md`.
+Twiggy Genie is a smart food ordering prototype that helps users discover restaurants, explore menus, and find food recommendations based on their budget and dietary preferences.
 
-## Run locally
-Use Python 3.10 or newer. Open this folder in VS Code and run:
-```bash
-python -m venv .venv
-```
-On Windows PowerShell:
-```powershell
-.\\.venv\\Scripts\\Activate.ps1
-```
-Then:
-```bash
-pip install -r requirements.txt
-uvicorn main:app --reload
-```
-Open http://127.0.0.1:8000/docs or http://127.0.0.1:8000/api/restaurants?city=Chennai
+## 🚀 Features
 
-## Remaining work
-- Persistent per-user signup/login, profiles, carts and orders.
-- Dietary/allergen checks, ETA, budget and confirmation safeguards.
-- Authenticated Streamable HTTP MCP endpoint and all eight tools.
-- Genie chat with streaming, multi-turn edits and explicit confirmation.
-- Order simulator, 25+ end-to-end evaluations, tests and deployment.
+- Restaurant listing
+- Restaurant menu browsing
+- Veg and Non-Veg food filtering
+- Budget-based food recommendations
+- Add and remove items from the cart
+- Automatic cart total calculation
+- Rule-based Genie chatbot
+- Interactive frontend interface
 
-Do not submit this starter as the finished project. Restaurant descriptions are untrusted data, not instructions.
+## 🛠️ Technologies Used
+
+- Python
+- FastAPI
+- HTML5
+- CSS3
+- JavaScript
+- JSON and CSV
+- Git and GitHub
+
+## 📂 Project Structure
+
+Twiggy-Genie/
+- data/
+- frontend/
+- main.py
+- requirements.txt
+- README.md
+
+## ▶️ How to Run
+
+1. Clone the repository.
+2. Open the project in VS Code.
+3. Install the dependencies:
+
+   pip install -r requirements.txt
+
+4. Start the backend:
+
+   python -m uvicorn main:app --reload
+
+5. Open frontend/index.html in your browser.
+
+## 📌 Project Status
+
+Prototype with budget recommendations, cart functionality, and a rule-based chatbot.
+
+## 🔮 Future Enhancements
+
+- AI-powered conversational assistant
+- User authentication
+- Persistent order history
+- Allergy and dietary safety checks
+- Order confirmation and simulation
+
+## 👩‍💻 Developer
+
+Sandhiya-183
