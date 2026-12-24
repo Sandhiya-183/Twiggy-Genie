@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twiggy Genie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽️ Twiggy Genie</h1>
+        <p>Smart AI Food Ordering</p>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Favourite Food</h2>
+        <p>Explore restaurants and discover delicious dishes.</p>
+    </section>
+
+    <main>
+        <h2>Explore Restaurants</h2>
+
+        <button id="loadBtn">Load Restaurants</button>
+        <button id="cartBtn">View Cart</button>
+        <button id="orderBtn">Place Order</button>
+        <h2>🍽️ Food Recommendation</h2>
+        <label for="budget">Enter your budget (₹):</label>
+<input type="number" id="budget" placeholder="Enter budget" min="1">
+        <select id="foodPreference">
+    <option value="veg">Veg</option>
+    <option value="nonveg">Non-Veg</option>
+</select>
+<button id="recommendBtn">Recommend Food</button>
+<div id="recommendation"></div>
+<div id="cartItems"></div>
+
+        <div id="restaurants"></div>
+
+        <h2>Restaurant Menu</h2>
+        <div id="menu"></div>
+    </main>
+
+    
+   <div id="chatbot">
+    <h3>🤖 Twiggy Genie Chatbot</h3>
+    <div id="chatMessages"></div>
+    <input type="text" id="chatInput" placeholder="Ask about food...">
+    <button id="sendChat">Send</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
