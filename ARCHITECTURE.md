@@ -40,3 +40,14 @@ The results are displayed on the frontend.
 - Payment Integration
 - Live Order Tracking
 - Cloud Database
+## Data Model
+
+The application uses JSON files to store restaurant and dish data.
+Restaurant details include name, city, cuisine, rating and opening hours.
+Dishes are linked to their respective restaurants.
+
+## Trade-offs
+
+- JSON storage is simple to maintain but is less scalable than a database.
+- FastAPI provides a lightweight backend for handling requests.
+- The current catalogue uses static data instead of live restaurant data.
